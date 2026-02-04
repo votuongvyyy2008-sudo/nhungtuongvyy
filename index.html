@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>NVN Food – Ẩm thực</title>
+    <style>
+        body{
+            margin:0;
+            font-family: Arial, sans-serif;
+            background:#f5f5f5;
+            color:#333;
+        }
+        header{
+            background:#a82e2e;
+            color:white;
+            text-align:center;
+            padding:30px 0;
+        }
+        nav{
+            background:#8b1f1f;
+            text-align:center;
+        }
+        nav a{
+            color:white;
+            text-decoration:none;
+            padding:14px 18px;
+            display:inline-block;
+            font-weight:bold;
+        }
+        nav a:hover{
+            background:#a82e2e;
+        }
+        .container{
+            width:85%;
+            margin:auto;
+            padding:20px 0;
+        }
+        h2{
+            color:#a82e2e;
+            border-bottom:2px solid #a82e2e;
+            padding-bottom:5px;
+        }
+
+        .food-list{
+            display:grid;
+            grid-template-columns:repeat(3,1fr);
+            gap:25px;
+            margin-top:20px;
+        }
+        .food-card{
+            background:white;
+            border-radius:10px;
+            overflow:hidden;
+            box-shadow:0 4px 8px #ccc;
+            text-align:center;
+            padding-bottom:15px;
+        }
+        .food-card img{
+            width:100%;
+            height:220px;
+            object-fit:cover;
+        }
+        .food-card span{
+            color:#a82e2e;
+            font-weight:bold;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            background:white;
+            margin-top:15px;
+        }
+        th,td{
+            border:1px solid #ccc;
+            padding:10px;
+            text-align:center;
+        }
+        th{
+            background:#f2c1c1;
+        }
+
+        form{
+            background:white;
+            padding:15px;
+            margin-top:15px;
+            border-radius:6px;
+        }
+        input,textarea{
+            width:100%;
+            padding:8px;
+            margin-bottom:10px;
+        }
+        button{
+            background:#a82e2e;
+            color:white;
+            border:none;
+            padding:10px 15px;
+            cursor:pointer;
+        }
+
+        footer{
+            background:#333;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:30px;
+        }
+
+        @media (max-width:768px){
+            .food-list{
+                grid-template-columns:1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>NVN FOOD</h1>
+    <p>Khám phá thế giới ẩm thực hấp dẫn</p>
+</header>
+
+<nav>
+    <a href="#gioithieu">Giới thiệu</a>
+    <a href="#thucdon">Thực đơn</a>
+    <a href="#banggia">Bảng giá</a>
+    <a href="#lienhe">Liên hệ</a>
+</nav>
+
+<main class="container">
+
+<section id="gioithieu">
+    <h2>Giới thiệu nhanh</h2>
+    <p>Thực đơn món Âu của nhà hàng NVN FOOD mang đến sự kết hợp tinh tế
+        giữa hương vị truyền thống châu Âu và phong cách chế biến hiện đại.
+    </p>
+</section>
+
+<section id="thucdon">
+    <h2>Món ăn nổi bật</h2>
+    <div class="food-list">
+
+        <div class="food-card">
+            <img src="https://fujifoods.vn/wp-content/uploads/2020/12/beef-steak-bo-toi-2.jpg">
+            <h3>Beefsteak</h3>
+            <p>Thịt bò áp chảo mềm, sốt tiêu đen.</p>
+            <span>180.000 VNĐ</span>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe">
+            <h3>Salad rau củ</h3>
+            <p>Rau tươi trộn sốt mè thanh mát.</p>
+            <span>65.000 VNĐ</span>
+        </div>
+
+        <div class="food-card">
+            <img src="https://cdn.tgdd.vn/Files/2020/05/05/1253534/cach-lam-my-y-sot-tom-pho-mai-don-gian-sieu-ngon--10.png">
+            <h3>Pasta Ý</h3>
+            <p>Mì Ý sốt kem béo ngậy.</p>
+            <span>120.000 VNĐ</span>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+            <h3>Hamburger</h3>
+            <p>Bánh mì kẹp thịt bò và phô mai.</p>
+            <span>95.000 VNĐ</span>
+        </div>
+
+        <div class="food-card">
+            <img src="https://www.huongnghiepaau.com/wp-content/uploads/2017/07/999cf916d676bcea9e5646256b3e0198.jpg">
+            <h3>Pizza hải sản</h3>
+            <p>Đế giòn, phô mai kéo sợi.</p>
+            <span>160.000 VNĐ</span>
+        </div>
+
+        <div class="food-card">
+            <img src="https://www.recipetineats.com/tachyon/2025/09/Panna-cotta_8-close-up.jpg">
+            <h3>Panna Cotta</h3>
+            <p>Món tráng miệng mềm mịn.</p>
+            <span>85.000 VNĐ</span>
+        </div>
+
+    </div>
+</section>
+
+<section id="banggia">
+    <h2>Bảng giá tổng hợp</h2>
+    <table>
+        <tr>
+            <th>STT</th>
+            <th>Tên món</th>
+            <th>Loại</th>
+            <th>Giá</th>
+        </tr>
+        <tr><td>1</td><td>Beefsteak</td><td>Món chính</td><td>180.000</td></tr>
+        <tr><td>2</td><td>Salad</td><td>Khai vị</td><td>65.000</td></tr>
+        <tr><td>3</td><td>Pasta</td><td>Món chính</td><td>120.000</td></tr>
+        <tr><td>4</td><td>Hamburger</td><td>Món nhanh</td><td>95.000</td></tr>
+        <tr><td>5</td><td>Pizza</td><td>Món chính</td><td>160.000</td></tr>
+        <tr><td>6</td><td>Panna Cotta</td><td>Tráng miệng</td><td>85.000</td></tr>
+    </table>
+</section>
+
+<section id="lienhe">
+    <h2>Góp ý cho trang</h2>
+    <form id="form">
+        <input type="text" id="ten" placeholder="Họ và tên" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <textarea id="noidung" placeholder="Nội dung góp ý" required></textarea><button type="submit">Gửi góp ý</button>
+    </form>
+    <p id="thongbao"></p>
+</section>
+
+<section id="thongke">
+    <h2>Tổng hợp góp ý của khách hàng</h2>
+    <table id="bangGopY">
+        <tr>
+            <th>Họ và tên</th>
+            <th>Email</th>
+            <th>Nội dung góp ý</th>
+        </tr>
+    </table>
+</section>
+
+</main>
+
+<footer>
+    <p><strong>NVN FOOD</strong> - Trang wed giới thiệu ẩm thực</p>
+    <p>
+        Địa chỉ: 17 Huỳnh Tấn Phát - Mũi Né, Lâm Đồng<br>
+        Email: <a href="mailto:nvnfood@gmail.com">nvnfood@gmail.com</a>
+    </p>
+    <p>@ 2026 NVN Food - Website phục vụ học tập</p>
+    <p>Thiết kế bởi Nhung & Tường Vy
+</footer>
+</footer>
+    
+<script>
+document.getElementById("form").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    let ten = document.getElementById("ten").value;
+    let email = document.getElementById("email").value;
+    let noidung = document.getElementById("noidung").value;
+
+    let table = document.getElementById("bangGopY");
+    let row = table.insertRow();
+
+    row.insertCell(0).innerText = ten;
+    row.insertCell(1).innerText = email;
+    row.insertCell(2).innerText = noidung;
+
+    document.getElementById("thongbao").innerText =
+        "Cảm ơn bạn đã gửi góp ý!";
+
+    this.reset();
+});
+</script>
+
+</body>
+</html>
